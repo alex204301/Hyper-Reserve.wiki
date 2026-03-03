@@ -1,11 +1,12 @@
-</body></html><!--EndFragment-->
-</body>
-</html># Hyper-Reserve API 명세서
-
-> **버전**: v1.0  
-> **Base URL**: `/api/v1`  
-> **인증 방식**: JWT Bearer Token  
-> **최종 수정일**: 2026-03-03
+<html>
+<body>
+<html><head></head><body><h1>Hyper-Reserve API 명세서</h1>
+<blockquote>
+<p><strong>버전</strong>: v1.0<br>
+<strong>Base URL</strong>: <code>/api/v1</code><br>
+<strong>인증 방식</strong>: JWT Bearer Token<br>
+<strong>최종 수정일</strong>: 2026-03-03</p>
+</blockquote>
 
 ---
 
