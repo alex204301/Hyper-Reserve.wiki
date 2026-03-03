@@ -9,20 +9,6 @@
 
 ---
 
-## 목차
-
-1. [[공통 규칙](https://claude.ai/chat/004d6f19-779c-4f6c-99c1-700469c95871#1-%EA%B3%B5%ED%86%B5-%EA%B7%9C%EC%B9%99)](#1-공통-규칙)
-2. [[Auth - 인증](https://claude.ai/chat/004d6f19-779c-4f6c-99c1-700469c95871#2-auth---%EC%9D%B8%EC%A6%9D)](#2-auth---인증)
-3. [[Concert - 공연](https://claude.ai/chat/004d6f19-779c-4f6c-99c1-700469c95871#3-concert---%EA%B3%B5%EC%97%B0)](#3-concert---공연)
-4. [[Seat - 좌석](https://claude.ai/chat/004d6f19-779c-4f6c-99c1-700469c95871#4-seat---%EC%A2%8C%EC%84%9D)](#4-seat---좌석)
-5. [[Reservation - 예약](https://claude.ai/chat/004d6f19-779c-4f6c-99c1-700469c95871#5-reservation---%EC%98%88%EC%95%BD)](#5-reservation---예약)
-6. [[Payment - 결제](https://claude.ai/chat/004d6f19-779c-4f6c-99c1-700469c95871#6-payment---%EA%B2%B0%EC%A0%9C)](#6-payment---결제)
-7. [[Admin - 어드민](https://claude.ai/chat/004d6f19-779c-4f6c-99c1-700469c95871#7-admin---%EC%96%B4%EB%93%9C%EB%AF%BC)](#7-admin---어드민)
-8. [[예약 상태 흐름](https://claude.ai/chat/004d6f19-779c-4f6c-99c1-700469c95871#8-%EC%98%88%EC%95%BD-%EC%83%81%ED%83%9C-%ED%9D%90%EB%A6%84)](#8-예약-상태-흐름)
-9. [[에러 코드 정의](https://claude.ai/chat/004d6f19-779c-4f6c-99c1-700469c95871#9-%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-%EC%A0%95%EC%9D%98)](#9-에러-코드-정의)
-
----
-
 ## 1. 공통 규칙
 
 ### 인증 헤더
