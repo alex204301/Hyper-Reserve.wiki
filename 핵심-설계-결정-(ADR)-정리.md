@@ -1,12 +1,12 @@
 ---
 
 ## CI/CD에 대한 ADR들
-### 1. 왜 Docker Hub를 썼는가? (AWS ECR 대신)
+1. 왜 Docker Hub를 썼는가? (AWS ECR 대신)
 AWS ECR은 IAM 인증이 필요해 GitHub Actions 설정이 복잡해집니다.
 개인 프로젝트 규모에서는 Docker Hub 무료 플랜으로도 충분하며,
 CI/CD 파이프라인 구성의 복잡도를 낮추는 것을 우선했습니다.
 
-### 2. 왜 blue-green 배포가 아닌 단순 재시작 방식인가?
+2. 왜 blue-green 배포가 아닌 단순 재시작 방식인가?
 blue-green 배포는 무중단 배포를 위해 서버가 2대 이상 필요합니다.
 프리티어 환경에서는 현실적이지 않으므로, 단순 컨테이너 교체 방식을 선택했습니다.
 
